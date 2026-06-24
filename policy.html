@@ -1,0 +1,1030 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Automation Labs</title>
+    <meta name="description"
+        content="Privacy Policy for Automation Labs. Understand how we collect, use, and protect your data.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #4F46E5;
+            --primary-dark: #4338CA;
+            --gradient-from: #6366F1;
+            --gradient-to: #8B5CF6;
+            --light-gray: #F9FAFB;
+            --dark-gray: #1F2937;
+            --accent: #10b981;
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        /* NAVBAR */
+        #navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #f9fafb;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            z-index: 999;
+        }
+
+        /* CONTAINER */
+        .nav-container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 30px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* LOGO */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: #6366f1;
+        }
+
+        /* NAV LINKS */
+        .nav-links {
+            display: flex;
+            gap: 34px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #374151;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #7c3aed;
+        }
+
+        /* BUTTON */
+        .get-started-btn {
+            padding: 10px 22px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            color: #fff;
+            cursor: pointer;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            transition: 0.3s;
+        }
+
+        .get-started-btn:hover {
+            opacity: 0.9;
+        }
+
+
+        /* NAVBAR */
+        #navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 999;
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 7rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #fff 0%, #94a3b8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin: 2.5rem 0 1rem;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            margin: 1.5rem 0 0.75rem;
+            color: var(--text-primary);
+        }
+
+        p,
+        li {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .policy-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 2rem;
+        }
+
+        .btn-back:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem 0;
+            border-top: 1px solid var(--glass-border);
+            margin-top: 4rem;
+            color: var(--text-secondary);
+        }
+
+        blockquote {
+            border-left: 4px solid var(--primary);
+            padding-left: 1rem;
+            font-style: italic;
+            margin: 1.5rem 0;
+            background: rgba(99, 102, 241, 0.1);
+            padding-top: 0.5rem;
+            padding-bottom: 0.1rem;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .date-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--accent);
+            border-radius: 99px;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 2rem 1rem;
+            }
+
+            .policy-card {
+                padding: 1.5rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+
+
+        .contact-btn-wrapper {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            margin-top: 10px;
+            /* 🔽 30px → 10px (upar aa jayega) */
+            margin-bottom: 10px;
+            /* footer se thoda gap */
+        }
+
+
+
+        .contact-btn {
+            padding: 14px 36px;
+            font-size: 16px;
+            font-weight: 600;
+            color: rgb(52, 28, 119);
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: linear-gradient(135deg, #7c3aed, #06b6d4);
+            box-shadow: 0 0 20px #7c3aed;
+        }
+
+
+        .contact-btn:active {
+            transform: scale(0.96);
+        }
+
+        .contact-btn {
+            padding: 14px 36px;
+            font-size: 16px;
+            font-weight: 600;
+            color: rgb(52, 28, 119);
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: linear-gradient(135deg, #7c3aed, #06b6d4);
+            box-shadow: 0 0 20px #7c3aed;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 4rem 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .hero-badge-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--secondary);
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        footer {
+            background: #0f172a;
+            /* dark premium black */
+            color: #fff;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+             LOGO -->
+<!-- <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-robot text-white"></i>
+                </div>
+                <span class="logo-text">AI Automation Labs</span>
+            </div> -->
+
+<!-- NAV LINKS -->
+<!-- <div class="nav-links">
+                <button class="get-started-btn" onclick="window.location.href='/'">Back to Home</button>
+                <button class="get-started-btn"
+                    onclick="window.location.href='https://www.linkedin.com/company/ai-automation-labs-llp/?viewAsMember=true'">Contact
+                    Us</button>
+            </div>
+    </nav>
+    <div class="container">
+        <header>
+            <section class="hero">
+                <h1>Your Privacy Matters at AI Automation Labs</h1>
+            </section>
+            <div class="date-badge">Effective date: February 15, 2026</div>
+        </header>
+        <main class="policy-card">
+            <h2>1. Introduction</h2>
+            <p>Welcome to <strong>Ai Automation Labs</strong>This Privacy Policy explains how our AI-powered services
+                operate with respect to user privacy. We are committed to transparency and protecting your information
+                while delivering innovative AI solutions.</p>
+
+            <h2>2. Information We Collect</h2>
+            <p>We may collect personal information that you voluntarily provide when you contact us, fill out forms,
+                subscribe to newsletters, or otherwise interact with the website, such as:</p>
+            <ul>
+                <li>Name</li>
+                <li>Email address</li>
+                <li>Phone number</li>
+                <li>Any information you include in messages you send us</li>
+            </ul>
+
+            <h2>3. How We Use Your Information</h2>
+            <p>We may use the information we collect for purposes including:</p>
+            <ul>
+                <li>Providing, operating, and improving our services</li>
+                <li>Responding to your inquiries and requests</li>
+                <li>Sending newsletters, updates, or promotional emails (with your consent)</li>
+                <li>Complying with legal obligations</li>
+            </ul>
+            <blockquote>
+                <strong>Note:</strong> By providing your email, you consent to receiving emails about updates,
+                promotions, or services from us. You can opt out of marketing emails at any time by following the
+                unsubscribe instructions included in the email.
+            </blockquote>
+
+            <h2>4. Information Sharing and Disclosure</h2>
+            <p>We do <strong>not sell or lease</strong> your personal information to third parties.</p>
+            <p>We may share information:</p>
+            <ul>
+                <li>With service providers who help us operate the website (e.g., hosting, analytics)</li>
+                <li>When required by law or legal process</li>
+                <li>To protect our rights, safety, or property</li>
+                <li>With your consent</li>
+            </ul>
+
+
+            <h2>5. Your Rights</h2>
+            <p>Depending on your location, you may have rights regarding your personal data, such as:</p>
+            <ul>
+                <li>Accessing the data we hold about you</li>
+                <li>Requesting correction or deletion</li>
+                <li>Withdrawing consent to processing</li>
+                <li>Opting out of marketing communications</li>
+            </ul>
+            <p>To exercise these rights, contact us at the email below.</p>
+
+
+            AI & Automation Specific Sections 
+            <h2>6. Cookies and Tracking Technologies</h2>
+            <p>We use cookies and similar tracking technologies to enhance your experience on our website, analyze
+                traffic, and understand user behavior.</p>
+            <p>Cookies help us to:</p>
+            <ul>
+                <li>Ensure the website functions properly</li>
+                <li>Remember user preferences</li>
+                <li>Improve performance and user experience</li>
+                <li>Analyze usage for service improvement</li>
+            </ul>
+            <p>You can control or disable cookies through your browser settings. Disabling cookies may affect certain
+                features of the website.</p>
+
+            <h2>7. AI & Automation Services Data Processing</h2>
+            <p>As an AI and automation solutions provider, some of our services may process data that you voluntarily
+                submit through:</p>
+            <ul>
+                <li>Contact forms</li>
+                <li>Chat interfaces</li>
+                <li>Workflow automations</li>
+                <li>Integrated third-party tools</li>
+            </ul>
+            <p>This data is used <strong>only for providing the requested service, automation, or response</strong>.</p>
+            <p>We do <strong>not sell, rent, or use your private data for training public AI models</strong>.</p>
+            <p>You are responsible for ensuring that the data you provide:</p>
+            <ul>
+                <li>Does not violate any law</li>
+                <li>Does not contain sensitive personal data unless required for the service</li>
+            </ul>
+
+            <h2>8. Third-Party Integrations and APIs</h2>
+            <p>Our services may integrate with trusted third-party platforms such as:</p>
+            <ul>
+                <li>Automation platforms (e.g., workflow tools)</li>
+                <li>CRM systems</li>
+                <li>Email delivery services</li>
+                <li>Cloud infrastructure providers</li>
+                <li>Analytics tools</li>
+            </ul>
+            <p>These providers process data according to their own privacy policies.</p>
+            <p>We only share the minimum amount of data required for the service to function.</p>
+
+            <h2>9. Data Security</h2>
+            <p>We implement reasonable technical and organizational measures to protect information from unauthorized
+                access, disclosure, alteration, and destruction. However, no security system can be guaranteed 100%
+                secure.</p>
+
+            <h2>10. Third‑Party Services</h2>
+            <p>Our website may link to or embed services from third parties (e.g., analytics, contact forms). These
+                third parties have their own privacy practices and policies — we encourage you to review them. We are
+                not responsible for the privacy practices of third‑party sites.</p>
+
+            <h2>11. Data Retention</h2>
+            <p>We retain personal information only for as long as needed for the purposes described in this Privacy
+                Policy or as required by law.</p>
+
+
+            <h2>12. Children’s Privacy</h2>
+            <p>Our services are not intended for children under 13 (or the minimum age in your jurisdiction). We do not
+                knowingly collect personal information from children. If we learn we collected information from a child
+                without parental consent, we will take steps to delete it.</p>
+
+
+            <h2>13. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time. The “Effective date” at the top will be updated to
+                reflect changes. Continued use of the Site after updates constitutes acceptance of the updated Privacy
+                Policy.</p>
+
+
+
+            <h2>14. Contact Us</h2>
+            <p>If you have questions about this Privacy Policy or want to exercise your data rights, contact us.</p>
+            <p>Email: <a href="mailto:info@automationlabs.online">info@automationlabs.online</a></p>
+    </div>
+    <footer>
+        <p>&copy; 2024 AI Automation Labs. All rights reserved.</p>
+    </footer>
+</body>
+
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Automation Labs</title>
+    <meta name="description"
+        content="Privacy Policy for Automation Labs. Understand how we collect, use, and protect your data.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #4F46E5;
+            --primary-dark: #4338CA;
+            --gradient-from: #6366F1;
+            --gradient-to: #8B5CF6;
+            --light-gray: #F9FAFB;
+            --dark-gray: #1F2937;
+            --accent: #10b981;
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        /* NAVBAR */
+        #navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #f9fafb;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            z-index: 999;
+        }
+
+        /* CONTAINER */
+        .nav-container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 30px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* LOGO */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: #6366f1;
+        }
+
+        /* NAV LINKS */
+        .nav-links {
+            display: flex;
+            gap: 34px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #374151;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #7c3aed;
+        }
+
+        /* BUTTON */
+        .get-started-btn {
+            padding: 10px 22px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            color: #fff;
+            cursor: pointer;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            transition: 0.3s;
+        }
+
+        .get-started-btn:hover {
+            opacity: 0.9;
+        }
+
+
+        /* NAVBAR */
+        #navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 999;
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 7rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #fff 0%, #94a3b8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin: 2.5rem 0 1rem;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            margin: 1.5rem 0 0.75rem;
+            color: var(--text-primary);
+        }
+
+        p,
+        li {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .policy-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 2rem;
+        }
+
+        .btn-back:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem 0;
+            border-top: 1px solid var(--glass-border);
+            margin-top: 4rem;
+            color: var(--text-secondary);
+        }
+
+        blockquote {
+            border-left: 4px solid var(--primary);
+            padding-left: 1rem;
+            font-style: italic;
+            margin: 1.5rem 0;
+            background: rgba(99, 102, 241, 0.1);
+            padding-top: 0.5rem;
+            padding-bottom: 0.1rem;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .date-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--accent);
+            border-radius: 99px;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 2rem 1rem;
+            }
+
+            .policy-card {
+                padding: 1.5rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+
+
+        .contact-btn-wrapper {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            margin-top: 10px;
+            /* 🔽 30px → 10px (upar aa jayega) */
+            margin-bottom: 10px;
+            /* footer se thoda gap */
+        }
+
+
+
+        .contact-btn {
+            padding: 14px 36px;
+            font-size: 16px;
+            font-weight: 600;
+            color: rgb(52, 28, 119);
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: linear-gradient(135deg, #7c3aed, #06b6d4);
+            box-shadow: 0 0 20px #7c3aed;
+        }
+
+
+        .contact-btn:active {
+            transform: scale(0.96);
+        }
+
+        .contact-btn {
+            padding: 14px 36px;
+            font-size: 16px;
+            font-weight: 600;
+            color: rgb(52, 28, 119);
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: linear-gradient(135deg, #7c3aed, #06b6d4);
+            box-shadow: 0 0 20px #7c3aed;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 4rem 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .hero-badge-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--secondary);
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        footer {
+            background: #0f172a;
+            /* dark premium black */
+            color: #fff;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <!-- LOGO -->
+            <div class="logo">
+                <a href="/">
+                    <img src="logo.jpg" alt="AI Automation Labs" style="height: 40px; width: auto;">
+                </a>
+            </div>
+
+            <!-- NAV LINKS -->
+            <div class="nav-links">
+                <button class="get-started-btn" onclick="window.location.href='/'">Back to Home</button>
+                <button class="get-started-btn"
+                    onclick="window.location.href='https://www.linkedin.com/company/ai-automation-labs-llp/?viewAsMember=true'">Contact
+                    Us</button>
+            </div>
+    </nav>
+    <div class="container">
+        <header>
+            <section class="hero">
+                <h1>Your Privacy Matters at AI Automation Labs</h1>
+            </section>
+            <div class="date-badge">Effective date: February 15, 2026</div>
+        </header>
+        <main class="policy-card">
+            <h2>1. Introduction</h2>
+            <p>Welcome to <strong>Ai Automation Labs</strong>This Privacy Policy explains how our AI-powered services
+                operate with respect to user privacy. We are committed to transparency and protecting your information
+                while delivering innovative AI solutions.</p>
+
+            <h2>2. Information We Collect</h2>
+            <p>We may collect personal information that you voluntarily provide when you contact us, fill out forms,
+                subscribe to newsletters, or otherwise interact with the website, such as:</p>
+            <ul>
+                <li>Name</li>
+                <li>Email address</li>
+                <li>Phone number</li>
+                <li>Any information you include in messages you send us</li>
+            </ul>
+
+            <h2>3. How We Use Your Information</h2>
+            <p>We may use the information we collect for purposes including:</p>
+            <ul>
+                <li>Providing, operating, and improving our services</li>
+                <li>Responding to your inquiries and requests</li>
+                <li>Sending newsletters, updates, or promotional emails (with your consent)</li>
+                <li>Complying with legal obligations</li>
+            </ul>
+            <blockquote>
+                <strong>Note:</strong> By providing your email, you consent to receiving emails about updates,
+                promotions, or services from us. You can opt out of marketing emails at any time by following the
+                unsubscribe instructions included in the email.
+            </blockquote>
+
+            <h2>4. Information Sharing and Disclosure</h2>
+            <p>We do <strong>not sell or lease</strong> your personal information to third parties.</p>
+            <p>We may share information:</p>
+            <ul>
+                <li>With service providers who help us operate the website (e.g., hosting, analytics)</li>
+                <li>When required by law or legal process</li>
+                <li>To protect our rights, safety, or property</li>
+                <li>With your consent</li>
+            </ul>
+
+
+            <h2>5. Your Rights</h2>
+            <p>Depending on your location, you may have rights regarding your personal data, such as:</p>
+            <ul>
+                <li>Accessing the data we hold about you</li>
+                <li>Requesting correction or deletion</li>
+                <li>Withdrawing consent to processing</li>
+                <li>Opting out of marketing communications</li>
+            </ul>
+            <p>To exercise these rights, contact us at the email below.</p>
+
+
+            <!-- AI & Automation Specific Sections -->
+            <h2>6. Cookies and Tracking Technologies</h2>
+            <p>We use cookies and similar tracking technologies to enhance your experience on our website, analyze
+                traffic, and understand user behavior.</p>
+            <p>Cookies help us to:</p>
+            <ul>
+                <li>Ensure the website functions properly</li>
+                <li>Remember user preferences</li>
+                <li>Improve performance and user experience</li>
+                <li>Analyze usage for service improvement</li>
+            </ul>
+            <p>You can control or disable cookies through your browser settings. Disabling cookies may affect certain
+                features of the website.</p>
+
+            <h2>7. AI & Automation Services Data Processing</h2>
+            <p>As an AI and automation solutions provider, some of our services may process data that you voluntarily
+                submit through:</p>
+            <ul>
+                <li>Contact forms</li>
+                <li>Chat interfaces</li>
+                <li>Workflow automations</li>
+                <li>Integrated third-party tools</li>
+            </ul>
+            <p>This data is used <strong>only for providing the requested service, automation, or response</strong>.</p>
+            <p>We do <strong>not sell, rent, or use your private data for training public AI models</strong>.</p>
+            <p>You are responsible for ensuring that the data you provide:</p>
+            <ul>
+                <li>Does not violate any law</li>
+                <li>Does not contain sensitive personal data unless required for the service</li>
+            </ul>
+
+            <h2>8. Third-Party Integrations and APIs</h2>
+            <p>Our services may integrate with trusted third-party platforms such as:</p>
+            <ul>
+                <li>Automation platforms (e.g., workflow tools)</li>
+                <li>CRM systems</li>
+                <li>Email delivery services</li>
+                <li>Cloud infrastructure providers</li>
+                <li>Analytics tools</li>
+            </ul>
+            <p>These providers process data according to their own privacy policies.</p>
+            <p>We only share the minimum amount of data required for the service to function.</p>
+
+            <h2>9. Data Security</h2>
+            <p>We implement reasonable technical and organizational measures to protect information from unauthorized
+                access, disclosure, alteration, and destruction. However, no security system can be guaranteed 100%
+                secure.</p>
+
+            <h2>10. Third‑Party Services</h2>
+            <p>Our website may link to or embed services from third parties (e.g., analytics, contact forms). These
+                third parties have their own privacy practices and policies — we encourage you to review them. We are
+                not responsible for the privacy practices of third‑party sites.</p>
+
+            <h2>11. Data Retention</h2>
+            <p>We retain personal information only for as long as needed for the purposes described in this Privacy
+                Policy or as required by law.</p>
+
+
+            <h2>12. Children’s Privacy</h2>
+            <p>Our services are not intended for children under 13 (or the minimum age in your jurisdiction). We do not
+                knowingly collect personal information from children. If we learn we collected information from a child
+                without parental consent, we will take steps to delete it.</p>
+
+
+            <h2>13. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time. The “Effective date” at the top will be updated to
+                reflect changes. Continued use of the Site after updates constitutes acceptance of the updated Privacy
+                Policy.</p>
+
+
+
+            <h2>14. Contact Us</h2>
+            <p>If you have questions about this Privacy Policy or want to exercise your data rights, contact us.</p>
+    </div>
+    <footer>
+        <p>&copy; 2024 AI Automation Labs. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
